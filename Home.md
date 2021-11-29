@@ -1,6 +1,7 @@
 # **1101 軟體工程開發實務專題**
-專題名稱： Four Season Bean <br>
-小組成員： <br>
+專題名稱：<br> 
+&emsp;&emsp;Four Season Bean <br>
+小組成員：<br>
 &emsp;&emsp;鄭景耀 D0808129 <br>
 &emsp;&emsp;羅珮語 D0843721 <br>
 &emsp;&emsp;林昱彤 D0845163 <br>
