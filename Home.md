@@ -19,3 +19,11 @@
 ## **類別圖**
 
 ![](https://img.onl/XfUYLd)
+
+## **加入購物車的類別圖**
+
+![](https://ibb.co/Q63vtk6)
+
+## **加入購物車的使用案例循序圖**
+
+![](https://ibb.co/b3sQSVK)
